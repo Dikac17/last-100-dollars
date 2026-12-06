@@ -1,1 +1,0 @@
-Temporary setup file to enable the repository About editor. It will be deleted after About is set.
